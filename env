@@ -1,0 +1,10 @@
+
+# Instructions:
+# 1. Copy this file to .env
+# 2. Replace the values with your actual Supabase project credentials
+# 3. Get these values from: https://supabase.com/dashboard/project/[your-project]/settings/api
+
+VITE_SUPABASE_URL=https://lrrdoxsqykwqqolfbmtw.supabase.co
+VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxycmRveHNxeWt3cXFvbGZibXR3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTYzMjM5OTcsImV4cCI6MjA3MTg5OTk5N30.TqZZfAUY2K5s1m4aEe8hWv8mWQ343wqSRF6z4IXo0R4
+
+VITE_SITE_URL=http://localhost:8080
